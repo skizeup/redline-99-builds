@@ -252,12 +252,13 @@ Radio Arvel : “Local Forecast”, “Carefree”, “Hillbilly Swing”, “Bo
 Onde 101 : “Big Rock”, “Movement Proposition”, “Volatile Reaction”, “Funk Game Loop”, “Malt Shop Bop”, “Raving Energy”, “Werq”
 Espace Classique : “Gymnopedie No 1”, “Canon in D Major”, “Danse Macabre”
 
-Voix du copilote et des animateurs / Co-driver and radio voices
+Voix du copilote, des animateurs, du speaker et du public des rallyes / Co-driver, radio and rally voices
 Synthétisées hors ligne avec Piper (https://github.com/OHF-Voice/piper1-gpl), voix « fr_FR-upmc-medium »
 (https://huggingface.co/rhasspy/piper-voices, voir la fiche du modèle) —
 Creative Commons Attribution-ShareAlike 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
-Les enregistrements produits (assets/audio/codriver/, assets/audio/radio/) sont diffusés sous la même licence CC BY-SA 4.0.
-Textes des annonces, flashs et météo : projet. Jingles, sifflement du turbo, cliquetis et bruit d’accord : synthèse du projet.
+Les enregistrements produits (assets/audio/codriver/, assets/audio/radio/, assets/audio/rally/) sont diffusés sous la même licence CC BY-SA 4.0.
+Textes des annonces, flashs et météo : projet. Jingles, sifflement du turbo, cliquetis, bruit d’accord, rumeur du public, applaudissements,
+corne de brume, déclencheur et tampon (V0.18) : synthèse du projet.
 
 
 
