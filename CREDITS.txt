@@ -1,0 +1,578 @@
+REDLINE ’99 — Carrosseries / Car bodies (V0.9.6, V0.10)
+
+“Milano '95 - Low poly model” by DanielZhabotinsky — Arvel Silex 1.6 (traction)
+https://sketchfab.com/3d-models/milano-95-low-poly-model-122a22d210234596ad23623588d0d166
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Modified: fitted to the game chassis, doors and lids split, source interior kept with the game's working instruments, mirrors and controls, Swiss plates.
+
+“Tiara GT '83 - Low Poly model” by DanielZhabotinsky — Arvel Névé R 1.8 (propulsion)
+https://sketchfab.com/3d-models/tiara-gt-83-low-poly-model-8918b07a427443cd8d1b334d9ad213a5
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Modified: fitted to the game chassis, doors and lids split, source interior kept with the game's working instruments, mirrors and controls, Swiss plates.
+
+“Thunderbolt '96 - Low Poly Model” by DanielZhabotinsky — Arvel Silex 4S 2.0 (intégrale)
+https://sketchfab.com/3d-models/thunderbolt-96-low-poly-model-25a4ff2002834ec1b4441c57ecd7ca9f
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Modified: fitted to the game chassis, doors and lids split, source interior kept with the game's working instruments, mirrors and controls, Swiss plates.
+
+“Fairheaven SW '84 - Low poly model” by DanielZhabotinsky — Arvel Fairheaven SW 2.3 (break, propulsion)
+https://sketchfab.com/3d-models/fairheaven-sw-84-low-poly-model-aa0becb6e854422596cac6b21bf79787
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Modified: own dimensions kept, doors and lids split, source interior kept with the game's working instruments, mirrors and controls, Swiss plates.
+
+“Kiri '86 - Low poly model” by DanielZhabotinsky — Arvel Kiri 1.3 (citadine, traction)
+https://sketchfab.com/3d-models/kiri-86-low-poly-model-5c17c582ef9549798f694b660feea42a
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Modified: own dimensions kept, doors and lids split, source interior kept with the game's working instruments, mirrors and controls, Swiss plates.
+
+The five bodies also drive and park in the valley traffic.
+
+REDLINE ’99 — Pièces et équipements / Parts and equipment (V0.13)
+
+Modèles Sketchfab, tous sous Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/
+Tous modifiés : échelle, orientation, allègement, matières ; logos de marques retirés (tools/blender/adapt_parts.py).
+All modified: scaled, turned, simplified, repainted; brand logos removed.
+
+“AİR FİLTER M50” by umutbey682009 — filtre à air compétition
+https://sketchfab.com/3d-models/air-filter-m50-8ed6ef48f99449858600bca802a9f57a
+
+“Carburetor air filter” by flow3d — filtre à air
+https://sketchfab.com/3d-models/carburetor-air-filter-c322cc6b55df4415a518b56f39491e18
+
+“Alternator” by dilkaarrow — alternateur
+https://sketchfab.com/3d-models/alternator-d2789bf232614301a0325c864706e0e6
+
+“Roll Cage” by Spencer_Evindsen — arceau
+https://sketchfab.com/3d-models/roll-cage-bba869d5a6fc4bfc81f47fe9596f0a2f
+
+“CLUTCH PLATE” by VR DESIGNER — embrayage
+https://sketchfab.com/3d-models/clutch-plate-58f18594f17741cea6df14fd48451a44
+
+“[Free] Coilover Shock Absorber Damper” by Robert Prispilović — ressort-amortisseur sport / compétition
+https://sketchfab.com/3d-models/free-coilover-shock-absorber-damper-92e61757780840a683abdd38c4e8a700
+
+“Shock absorber of the electric car Dubina Evo” by Dubina — ressort-amortisseur
+https://sketchfab.com/3d-models/shock-absorber-of-the-electric-car-dubina-evo-a8f99de15f754fb3b4fc3385cb112492
+
+“Brake Disk Vented Steel Rotor” by the 86 guy — disques de frein
+https://sketchfab.com/3d-models/brake-disk-vented-steel-rotor-afcbf63c2213414e93f0a4ffb5bb06f5
+
+“Fire extinguisher low-poly” by fumestic — extincteur
+https://sketchfab.com/3d-models/fire-extinguisher-low-poly-91457bbb11e5431e8985076ad5b13563
+
+“Low Poly Car- Mode Lights” by Aditya Voxel — rampe de phares
+https://sketchfab.com/3d-models/low-poly-car-mode-lights-2e4f200611de42bb8b72823ceba2bc3b
+
+“Exhuast muffler” by Silver10211 — échappement sport
+https://sketchfab.com/3d-models/exhuast-muffler-3163e0c9ef224901a33568113f62582d
+
+“Muffler” by DutchTheWood — échappement d’origine
+https://sketchfab.com/3d-models/muffler-12ead37382b047328896c3995db4e480
+
+“Phram oil filter” by Johnathon Goswick — filtre à huile
+https://sketchfab.com/3d-models/phram-oil-filter-e8d79955943144baaa10336ac1e07624
+
+“Old Rusty Spark Plug” by VladIG_CG — bougies
+https://sketchfab.com/3d-models/old-rusty-spark-plug-d634946e2ae3431aaee4d1e9b61f26ea
+
+“Car Radiator With LOD0 & LOD1 Fins” by nobody — radiateur
+https://sketchfab.com/3d-models/car-radiator-with-lod0-lod1-fins-2ea460b0b90445648710c6451a0a549f
+
+“5 Spoke Sport Rims” by Vitaliko — jantes cinq branches
+https://sketchfab.com/3d-models/5-spoke-sport-rims-767af6e5ce0c42c3a782a7beebfca433
+
+“O.Z Racing Route Rallye” by Wilbruh — jantes rallye
+https://sketchfab.com/3d-models/oz-racing-route-rallye-94f35906463d40e8a2d62483077cc782
+
+“Steel Wheel” by NNXST — jantes tôle
+https://sketchfab.com/3d-models/steel-wheel-a534ab94c250457fa5bb564ad940a5cc
+
+“JR11 Rim” by Eduard.CBN — jantes dix branches
+https://sketchfab.com/3d-models/jr11-rim-ae1b583194e34260b58633a538bad2ba
+
+“Seat of the electric car Dubina Evo” by Dubina — sièges baquets
+https://sketchfab.com/3d-models/seat-of-the-electric-car-dubina-evo-f1bfaf34ed9b4a1c998f680de54ed87b
+
+“Sport Seat Web” by Dmagic-Creation — sièges semi-baquets
+https://sketchfab.com/3d-models/sport-seat-web-4a967d87d0384414a9d94e8dc508c140
+
+“Ultimate Car Spoiler Pack | Game-Ready” by DevPoly3D — becquet et aileron rallye
+https://sketchfab.com/3d-models/ultimate-car-spoiler-pack-game-ready-61834dfc0ef444e8a41e10477dd5318c
+
+“Race Car Tow Hook” by Sanguine3DX — anneau de remorquage
+https://sketchfab.com/3d-models/race-car-tow-hook-631a6438c5614d8bbf2e54a3552dd3d2
+
+“Momo Steering Wheel” by st.Angelo — volant compétition
+https://sketchfab.com/3d-models/momo-steering-wheel-64fbcccf077e49a298679d6119508682
+
+“Momo Mod 08 Racing Steering wheels” by Sukimoto — volant sport
+https://sketchfab.com/3d-models/momo-mod-08-racing-steering-wheels-2268f6ba31dd4bd3bb17ad6b34a7545d
+
+“Big Country Labs Style Spoiler Wing” by Socksthecat — aileron à grande lame
+https://sketchfab.com/3d-models/big-country-labs-style-spoiler-wing-a0e040a6c7aa40babe210e9e7637a846
+
+REDLINE ’99 — Moteur / Engine
+“Car Engine Loop 96kHz, 4s” by qubodup
+https://opengameart.org/content/car-engine-loop-96khz-4s
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+Original normalized stereo WAV, renamed. Playback pitch, filtering, level and
+mix vary in game with engine speed, load and listener position.
+
+REDLINE ’99 — Audio (V0.12)
+
+Enregistrements réels de Freesound (https://freesound.org). Tous modifiés : découpés,
+recalés en régime, bouclés, filtrés, égalisés et mixés en jeu (tools/audio/).
+Real recordings from Freesound, all modified (cut, rpm-flattened, looped, filtered, mixed).
+
+Moteurs / Engines (assets/audio/car/<voiture>/)
+“car engine revving up to 7000 rpm (Rover 216 GSi).aif” by Tomlija — Silex 1.6
+https://freesound.org/people/Tomlija/sounds/106553/
+Creative Commons Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+“CivicSI.Accelerating.Garage.wav” by rfhache — Névé R 1.8
+https://freesound.org/people/rfhache/sounds/55385/
+Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+“WRX - Exhaust sounds” by ulose2piranha — Silex 4S 2.0
+https://freesound.org/people/ulose2piranha/sounds/273334/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Import car revs on Chassis Dyno with Turbo.wav” by editboy23 — Silex 4S 2.0, haut régime
+https://freesound.org/people/editboy23/sounds/496171/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“cookedvolvo.wav” by Mihacappy — Fairheaven SW 2.3
+https://freesound.org/people/Mihacappy/sounds/817388/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Volvo rev” by aharris4455 — Fairheaven SW 2.3
+https://freesound.org/people/aharris4455/sounds/714178/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Engine Start Idle Rev Shut Off (From Outside Hood Closed) on 1990 Volvo 240 DL” by j_soundeffects — Fairheaven SW 2.3, haut régime
+https://freesound.org/people/j_soundeffects/sounds/639227/
+Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+“Elantra Engine Idle and Rev” by microman502 — Kiri 1.3
+https://freesound.org/people/microman502/sounds/865228/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Renault 19 underhood acceleration” by lovretta — Kiri 1.3, haut régime
+https://freesound.org/people/lovretta/sounds/141240/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Turbo Spooling and Blow Off.WAV” by EwanPenman11 — soupape de décharge (Silex 4S)
+https://freesound.org/people/EwanPenman11/sounds/659544/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Route, météo et habitacle / Road, weather and cabin
+“Car rolling on asphalt .wav” by orlandorizo — roulement asphalte
+https://freesound.org/people/orlandorizo/sounds/591079/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Tires on Gravel Road 2” by OBXJohn — gravier
+https://freesound.org/people/OBXJohn/sounds/251662/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Wind-inside car-091007.wav” by ra_gun — vent
+https://freesound.org/people/ra_gun/sounds/82267/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Car Driving Vibrations #002 via Low Frequency Geo Microphone” by bassimat — vibrations d’habitacle
+https://freesound.org/people/bassimat/sounds/831911/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Ambiance_Rain_Inside_Car_Close_Roof_Loop_Stereo.wav” by Nox_Sound — pluie sur la carrosserie
+https://freesound.org/people/Nox_Sound/sounds/535870/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Chocs / Impacts
+“Fast Collision” by qubodup — choc léger
+https://freesound.org/people/qubodup/sounds/332056/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Collision” by qubodup — choc léger
+https://freesound.org/people/qubodup/sounds/332058/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Car_Door_Hit.wav” by mickyman5000 — choc léger
+https://freesound.org/people/mickyman5000/sounds/340539/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Car Crash (with Glass)” by magnuswaker — choc lourd
+https://freesound.org/people/magnuswaker/sounds/592388/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Car Crash” by squareal — choc lourd
+https://freesound.org/people/squareal/sounds/237375/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Impact on metal” by JoMungus — choc lourd
+https://freesound.org/people/JoMungus/sounds/726486/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Atelier / Workshop
+“ratchet socket wrench tool” by AlaskaRobotics — cliquet
+https://freesound.org/people/AlaskaRobotics/sounds/551497/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Single_Ratchet-05.wav” by CallFlan — cliquet
+https://freesound.org/people/CallFlan/sounds/495238/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Ratchet Wrench Fast Multiple” by Rudmer_Rotteveel — cliquet
+https://freesound.org/people/Rudmer_Rotteveel/sounds/591529/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“1 Inch Impact Gun.wav” by dudebrobrodude — écrou débloqué
+https://freesound.org/people/dudebrobrodude/sounds/466716/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Air Impact Wrench” by sevenbsb — écrou débloqué
+https://freesound.org/people/sevenbsb/sounds/349398/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“pipewrenchdrop.wav” by Mihacappy — outil qui tombe
+https://freesound.org/people/Mihacappy/sounds/835169/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“34 Wrench on concrete floor, indoor, 5 impacts.wav” by Bibow — outils qui tombent
+https://freesound.org/people/Bibow/sounds/426848/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“car hood close” by soundman9826 — capot refermé
+https://freesound.org/people/soundman9826/sounds/410134/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Musique des radios / Radio music
+Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/ — mono 22 kHz with an FM-radio filter (modified).
+Radio Arvel : “Local Forecast”, “Carefree”, “Hillbilly Swing”, “Bossa Antigua”, “Life of Riley”, “Cheery Monday”, “Laid Back Guitars”
+Onde 101 : “Big Rock”, “Movement Proposition”, “Volatile Reaction”, “Funk Game Loop”, “Malt Shop Bop”, “Raving Energy”, “Werq”
+Espace Classique : “Gymnopedie No 1”, “Canon in D Major”, “Danse Macabre”
+
+Voix du copilote et des animateurs / Co-driver and radio voices
+Synthétisées hors ligne avec Piper (https://github.com/OHF-Voice/piper1-gpl), voix « fr_FR-upmc-medium »
+(https://huggingface.co/rhasspy/piper-voices, voir la fiche du modèle) —
+Creative Commons Attribution-ShareAlike 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Les enregistrements produits (assets/audio/codriver/, assets/audio/radio/) sont diffusés sous la même licence CC BY-SA 4.0.
+Textes des annonces, flashs et météo : projet. Jingles, sifflement du turbo, cliquetis et bruit d’accord : synthèse du projet.
+
+
+
+	Car Kit (3.1)
+
+	Created/distributed by Kenney (www.kenney.nl)
+	Creation date: 02-04-2026 14:03
+
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	You can use this content for personal, educational, and commercial purposes.
+
+	Support by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)
+
+			------------------------------
+
+	• Website : www.kenney.nl
+	• Donate  : www.kenney.nl/donate
+
+	• Patreon : patreon.com/kenney
+
+	Follow on social media for updates:
+
+	• Twitter:	 twitter.com/KenneyNL
+	• BlueSky:	 kenney.bsky.social
+	• Instagram: instagram.com/kenney_nl
+REDLINE '99 — Arvel Silex
+Source: https://opengameart.org/content/car-kit
+Author: https://kenney.nl/assets/car-kit
+Car Kit 3.1, Models/GLB format/hatchback-sports.glb
+Adapted in Blender for the existing chassis, interactive panels and cockpit.
+
+REDLINE '99 — Arvel Névé
+Source: https://opengameart.org/content/car-kit
+Author: https://kenney.nl/assets/car-kit
+Car Kit 3.1, Models/GLB format/sedan-sports.glb
+License: Creative Commons Zero (CC0), http://creativecommons.org/publicdomain/zero/1.0/
+Adapted in Blender for the existing chassis, interactive panels and cockpit.
+
+REDLINE ’99 — Vie quotidienne et atelier / Daily life and workshop sounds (V0.16, V0.17)
+
+Freesound (https://freesound.org), CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+“Rooster crow” by jsbarrett
+https://freesound.org/people/jsbarrett/sounds/200339/
+
+“Morning rooster crow” by JoMungus
+https://freesound.org/people/JoMungus/sounds/719773/
+
+“SHOWER 25 SECONDS.wav” by metrostock99
+https://freesound.org/people/metrostock99/sounds/345103/
+
+“Fridge Hum” by cjwilso23
+https://freesound.org/people/cjwilso23/sounds/215144/
+
+“Drinking w/ Gulp” by Christopherderp
+https://freesound.org/people/Christopherderp/sounds/342233/
+
+“Eating Biscuit” by WasabiWielder
+https://freesound.org/people/WasabiWielder/sounds/334210/
+
+“Phone Old Landline Ringing” by robotjay
+https://freesound.org/people/robotjay/sounds/275163/
+
+“pan fry2.wav” by Vital_Sounds
+https://freesound.org/people/Vital_Sounds/sounds/534483/
+
+“Chainsaw - Tree cases.WAV” by Ohrwurm
+https://freesound.org/people/Ohrwurm/sounds/68391/
+
+“Cash Register Purchase” by Zott820
+https://freesound.org/people/Zott820/sounds/209578/
+
+“car_engine_won't start.wav” by KRAFTWERK2K1
+https://freesound.org/people/KRAFTWERK2K1/sounds/32416/
+
+“Car not starting.wav” by Ika.Komura
+https://freesound.org/people/Ika.Komura/sounds/520773/
+
+“FOL-gas-leak-01.wav” by henrikcederblad
+https://freesound.org/people/henrikcederblad/sounds/615668/
+
+“S41-23 Car bearing knocking; bad auto engine; loop.wav” by craigsmith
+https://freesound.org/people/craigsmith/sounds/675725/
+
+“Chair Metal Drag.m4a” by RoyalRose
+https://freesound.org/people/RoyalRose/sounds/560285/
+
+“SFX Electric ACtuator Under Load 1.mp3” by mpuffenbarger
+https://freesound.org/people/mpuffenbarger/sounds/683806/
+
+“foodmarket_2.aif” by Heigh-hoo
+https://freesound.org/people/Heigh-hoo/sounds/13648/
+
+“Spray Paint Shake Seven.wav” by cbakos
+https://freesound.org/people/cbakos/sounds/200377/
+
+“Spray Paint” by wolfdoctor
+https://freesound.org/people/wolfdoctor/sounds/555112/
+
+“Beer Can Opening.wav” by crowcountingman
+https://freesound.org/people/crowcountingman/sounds/581067/
+
+“LIGHTER FLICK 18” by reergaregs
+https://freesound.org/people/reergaregs/sounds/827026/
+
+“Cigarette inhale.wav” by kczub
+https://freesound.org/people/kczub/sounds/268963/
+
+“Burp - medium-deep” by Sadiquecat
+https://freesound.org/people/Sadiquecat/sounds/814323/
+
+“Distant Tractor FF656.aif” by martinimeniscus
+https://freesound.org/people/martinimeniscus/sounds/164444/
+
+“toilet flushing.wav” by tec_studio
+https://freesound.org/people/tec_studio/sounds/223982/
+
+“microwave bell chime ding retro click knob switch turn ” by dimapain
+https://freesound.org/people/dimapain/sounds/862191/
+
+“fire crackling, fireplace, BBQ” by AlexanderChe
+https://freesound.org/people/AlexanderChe/sounds/410404/
+
+“Air Sander.wav” by dnewtonjr
+https://freesound.org/people/dnewtonjr/sounds/164007/
+
+“Cow moo #3” by spurioustransients
+https://freesound.org/people/spurioustransients/sounds/513557/
+
+“Cow Moo 2” by invertedturtle
+https://freesound.org/people/invertedturtle/sounds/546479/
+
+“Metallic Clang.aif” by jasonLON
+https://freesound.org/people/jasonLON/sounds/125404/
+
+REDLINE '99 — People
+Microsoft Rocketbox avatars and animations
+https://github.com/microsoft/Microsoft-Rocketbox
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+REDLINE '99 — Props, rocks, vegetation, surfaces and skies
+Poly Haven (https://polyhaven.com), Creative Commons Zero (CC0)
+
+REDLINE '99 — Typeface
+Saira Semi Condensed
+Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name "Saira".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+REDLINE '99 — Engine and libraries
+Godot Engine 4.7 (https://godotengine.org), with Jolt Physics.
+
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Jolt Physics — Copyright (c) 2021 Jorrit Rouwe. MIT License (same terms as above).
+Portions of this software are copyright © 2025 The FreeType Project
+(www.freetype.org). All rights reserved.
+ENet — Copyright (c) 2002-2024 Lee Salzman. MIT License (same terms as above).
+Mbed TLS — Copyright The Mbed TLS Contributors. Apache License 2.0,
+https://www.apache.org/licenses/LICENSE-2.0
+Full list of Godot's third-party components and their licences:
+https://github.com/godotengine/godot/blob/master/COPYRIGHT.txt
+
+REDLINE '99 — Steering-wheel force feedback
+SDL3 (Simple DirectMedia Layer) 3.4.22, https://libsdl.org — used by the
+force-feedback helper (redline_ffb.exe, SDL3.dll), unmodified.
+
+Copyright (C) 1997-2025 Sam Lantinga <slouken@libsdl.org>
+
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
