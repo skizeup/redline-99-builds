@@ -7,22 +7,27 @@ Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
 ## Télécharger
 
-👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (569 Mo, V0.18.0)
+👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (570 Mo, V0.18.5.1)
 
 1. Clic droit sur le ZIP › **Extraire tout**.
 2. Lancer l'exe du dossier. Rien à installer.
 3. Si Windows affiche « Windows a protégé votre ordinateur » (le jeu n'est pas signé) : **Informations complémentaires › Exécuter quand même**.
+
+**Version de secours** : la [V0.18.0](../../releases/tag/v0.18.0). Les deux peuvent être installées en même temps, chacune garde sa propre partie. [Toutes les versions](../../releases).
 
 Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ça rame : **Paramètres › Graphismes**, baisser la qualité.
 
 ## Par où commencer
 
 - **Test Drive** : tout est ouvert, pour essayer les voitures et drifter tout de suite.
-- **Nouvelle carrière** : ton garage, des petits boulots et des spéciales de rallye.
+- **Nouvelle carrière** : 1’500 francs, une vieille voiture et un garage presque vide. Rallye, drift, livraisons, dépannage : c'est toi qui choisis. Le classeur sur la table de la cuisine dit quoi faire.
+- **Rallye** : seulement les rallyes, avec la voiture, la météo et le niveau que tu veux.
 - **Free Roam** : la vallée librement, avec les voitures débloquées en carrière. Option **Jour de rallye** : public et concurrents au bord de la spéciale.
 - **Défis et clubs** (menu Échap) : drift, slalom, freinage, 400 mètres…
 
 ![Drift sur le terrain d'essai](images/drift.jpg)
+
+![Le garage, avec le pont élévateur](images/garage.jpg)
 
 ![Rassemblement du vendredi soir](images/rassemblement.jpg)
 
@@ -45,6 +50,10 @@ La boîte est manuelle.
 | Menu | Échap | |
 
 Toutes les touches se changent dans **Paramètres › Commandes**.
+
+## Sauvegardes
+
+Ta partie est dans `%APPDATA%\REDLINE99-V0185`. Celle d'une version plus ancienne est reprise toute seule au premier lancement, et l'originale n'est pas touchée. Des copies de secours datées sont gardées dans `%APPDATA%\REDLINE99-backups`.
 
 ## Crédits
 
