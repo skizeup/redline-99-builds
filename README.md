@@ -7,13 +7,13 @@ Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
 ## Télécharger
 
-👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (579 Mo, **V0.19.4**, la version du playtest du 25 décembre)
+👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (579 Mo, **V0.19.4.1**, la version du playtest du 25 décembre)
 
 1. Clic droit sur le ZIP › **Extraire tout**.
 2. Lancer l'exe du dossier. Rien à installer.
 3. Si Windows affiche « Windows a protégé votre ordinateur » (le jeu n'est pas signé) : **Informations complémentaires › Exécuter quand même**.
 
-**Versions de secours**, au cas où : la [V0.18.5.1](../../releases/tag/v0.18.5.1) et la [V0.18.0](../../releases/tag/v0.18.0). Elles peuvent être installées en même temps que la V0.19.4, chacune garde sa propre partie. [Toutes les versions](../../releases).
+**Versions de secours**, au cas où : la [V0.18.5.1](../../releases/tag/v0.18.5.1) et la [V0.18.0](../../releases/tag/v0.18.0). Elles peuvent être installées en même temps que la V0.19.4.1, chacune garde sa propre partie. [Toutes les versions](../../releases).
 
 Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ça rame : **Paramètres › Graphismes**, baisser la qualité.
 
@@ -37,7 +37,7 @@ Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ç
 
 ## Commandes
 
-La boîte est manuelle.
+La boîte est manuelle. Pour qu'elle passe les vitesses toute seule : **Paramètres › Assistances › Boîte automatique** (marche arrière : rapport −, à l'arrêt).
 
 | Action | Clavier AZERTY (QWERTZ) | Manette Xbox |
 |---|---|---|
