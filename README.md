@@ -7,7 +7,7 @@ Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
 ## Télécharger
 
-👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (579 Mo, **V0.19.4.1**, la version du playtest du 25 décembre)
+👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (579 Mo, **V0.19.4.1**)
 
 1. Clic droit sur le ZIP › **Extraire tout**.
 2. Lancer l'exe du dossier. Rien à installer.
@@ -15,7 +15,12 @@ Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
 **Versions de secours**, au cas où : la [V0.18.5.1](../../releases/tag/v0.18.5.1) et la [V0.18.0](../../releases/tag/v0.18.0). Elles peuvent être installées en même temps que la V0.19.4.1, chacune garde sa propre partie. [Toutes les versions](../../releases).
 
-**Pour les curieux**, la version la plus avancée est la [V0.20.1](../../releases/tag/v0.20.1) : défis entre amis, une rivale en carrière, un 4x4 et sa piste de boue. C'est un aperçu : il s'installe à côté et travaille sur une copie de ta partie. Pour jouer ensemble, prenez tous la V0.19.4.1.
+**Pour les curieux**, deux aperçus, chacun avec ses nouveautés :
+
+- [V0.19.5](../../releases/tag/v0.19.5) : menus refaits, championnats, atelier en 3D, vrais rétroviseurs, pièces qui se détachent. Elle continue ta partie de la V0.19.4.1.
+- [V0.20.1](../../releases/tag/v0.20.1) : défis entre amis, une rivale en carrière, un 4x4 et sa piste de boue. Elle travaille sur une copie de ta partie.
+
+Pour jouer ensemble, prenez tous la V0.19.4.1.
 
 Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ça rame : **Paramètres › Graphismes**, baisser la qualité.
 
