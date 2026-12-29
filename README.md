@@ -7,30 +7,27 @@ Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
 ## Télécharger
 
-👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (579 Mo, **V0.19.4.1**)
+👉 **[REDLINE99-Windows.zip](../../releases/latest/download/REDLINE99-Windows.zip)** (579 Mo, **V0.19.5**)
 
 1. Clic droit sur le ZIP › **Extraire tout**.
 2. Lancer l'exe du dossier. Rien à installer.
 3. Si Windows affiche « Windows a protégé votre ordinateur » (le jeu n'est pas signé) : **Informations complémentaires › Exécuter quand même**.
 
-**Versions de secours**, au cas où : la [V0.18.5.1](../../releases/tag/v0.18.5.1) et la [V0.18.0](../../releases/tag/v0.18.0). Elles peuvent être installées en même temps que la V0.19.4.1, chacune garde sa propre partie. [Toutes les versions](../../releases).
+**Nouveau** : menus refaits, championnats, atelier en 3D, vrais rétroviseurs, pièces qui se détachent. Ta partie de la V0.19.4.1 continue.
 
-**Pour les curieux**, deux aperçus, chacun avec ses nouveautés :
+**Versions de secours**, au cas où : la [V0.19.4.1](../../releases/tag/v0.19.4.1), celle du playtest, puis la [V0.18.5.1](../../releases/tag/v0.18.5.1) et la [V0.18.0](../../releases/tag/v0.18.0). [Toutes les versions](../../releases).
 
-- [V0.19.5](../../releases/tag/v0.19.5) : menus refaits, championnats, atelier en 3D, vrais rétroviseurs, pièces qui se détachent. Elle continue ta partie de la V0.19.4.1.
-- [V0.20.1](../../releases/tag/v0.20.1) : défis entre amis, une rivale en carrière, un 4x4 et sa piste de boue. Elle travaille sur une copie de ta partie.
+**Pour les curieux**, un aperçu à part : la [V0.20.1](../../releases/tag/v0.20.1), avec des défis entre amis, une rivale en carrière, un 4x4 et sa piste de boue. Elle travaille sur une copie de ta partie et n'a pas encore les nouveautés de la V0.19.5. Pour jouer ensemble, prenez tous la V0.19.5.
 
-Pour jouer ensemble, prenez tous la V0.19.4.1.
-
-Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ça rame : **Paramètres › Graphismes**, baisser la qualité.
+Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ça rame : **Paramètres › Image**, baisser la qualité.
 
 ## Par où commencer
 
 - **Test Drive** : tout est ouvert, pour essayer les voitures et drifter tout de suite.
 - **Nouvelle carrière** : 1’500 francs, une vieille voiture et un garage presque vide. Rallye, drift, livraisons, dépannage : c'est toi qui choisis. Le classeur sur la table de la cuisine dit quoi faire.
-- **Rallye** : seulement les rallyes, avec la voiture, la météo et le niveau que tu veux.
+- **Rallye** : seulement les rallyes, avec la voiture, la météo et le niveau que tu veux. En **championnat**, une seule voiture à garder en état de manche en manche.
 - **Free Roam** : la vallée librement, avec les voitures débloquées en carrière. Option **Jour de rallye** : public et concurrents au bord de la spéciale.
-- **Créations** (menu Échap) : dessine la livrée de ta voiture, trace un parcours, écoute ta musique dans l'autoradio, échange tes fichiers `.r99` avec des amis.
+- **Créations** (menu principal ou Échap) : dessine la livrée de ta voiture, trace un parcours, écoute ta musique dans l'autoradio, échange tes fichiers `.r99` avec des amis.
 - **Le tunnel de la Cluse est ouvert** : derrière, le village de Pont, le barrage, le lac et le col de Valombre. Carte avec M.
 - **Défis et clubs** (menu Échap) : drift, slalom, freinage, 400 mètres…
 
@@ -44,7 +41,7 @@ Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ç
 
 ## Commandes
 
-La boîte est manuelle. Pour qu'elle passe les vitesses toute seule : **Paramètres › Assistances › Boîte automatique** (marche arrière : rapport −, à l'arrêt).
+La boîte est manuelle. Pour qu'elle passe les vitesses toute seule : **Paramètres › Conduite › Boîte automatique** (marche arrière : rapport −, à l'arrêt).
 
 | Action | Clavier AZERTY (QWERTZ) | Manette Xbox |
 |---|---|---|
