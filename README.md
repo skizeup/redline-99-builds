@@ -17,7 +17,7 @@ Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
 **Versions de secours**, au cas où : la [V0.19.4.1](../../releases/tag/v0.19.4.1), celle du playtest, puis la [V0.18.5.1](../../releases/tag/v0.18.5.1) et la [V0.18.0](../../releases/tag/v0.18.0). [Toutes les versions](../../releases).
 
-**Pour les curieux**, un aperçu à part : la [V0.20.1](../../releases/tag/v0.20.1), avec des défis entre amis, une rivale en carrière, un 4x4 et sa piste de boue. Elle travaille sur une copie de ta partie et n'a pas encore les nouveautés de la V0.19.5. Pour jouer ensemble, prenez tous la V0.19.5.
+**Pour les curieux**, une préversion à part : la [V0.21.0 « Les histoires du Val »](../../releases/tag/v0.21.0). Des habitants avec du caractère, une vache têtue, neuf défis absurdes, une soirée à plusieurs sur le même PC, une nouvelle radio, et vos amis dans le jeu grâce à de simples fichiers texte. Elle contient aussi le 4x4 et Romane, de l'aperçu [V0.20.1](../../releases/tag/v0.20.1). Elle travaille sur une copie de ta partie : tu peux garder la V0.19.5 à côté.
 
 Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ça rame : **Paramètres › Image**, baisser la qualité.
 
