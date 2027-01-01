@@ -25,7 +25,12 @@ https://sketchfab.com/3d-models/kiri-86-low-poly-model-5c17c582ef9549798f694b660
 Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
 Modified: own dimensions kept, doors and lids split, source interior kept with the game's working instruments, mirrors and controls, Swiss plates.
 
-The five bodies also drive and park in the valley traffic.
+“Bokaroo '67 - Low poly model” by DanielZhabotinsky — Arvel Grison V8 (4x4)
+https://sketchfab.com/3d-models/bokaroo-67-low-poly-model-22015d1863d6455aa31cfd738b972c50
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Modified: own dimensions kept, doors, bonnet and rear door split, spare wheel on the rear door, flag badges removed, source interior kept with the game's working controls, Swiss plates and brakes added.
+
+The first five bodies also drive and park in the valley traffic.
 
 REDLINE ’99 — Pièces et équipements / Parts and equipment (V0.13)
 
@@ -162,6 +167,10 @@ CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 https://freesound.org/people/lovretta/sounds/141240/
 CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 
+“Chevrolet Caprice (motor at different speeds & driving away)” by romanholtwick — Grison V8
+https://freesound.org/people/romanholtwick/sounds/391671/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
 “Turbo Spooling and Blow Off.WAV” by EwanPenman11 — soupape de décharge (Silex 4S)
 https://freesound.org/people/EwanPenman11/sounds/659544/
 CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
@@ -251,6 +260,24 @@ https://creativecommons.org/licenses/by/4.0/ — mono 22 kHz with an FM-radio fi
 Radio Arvel : “Local Forecast”, “Carefree”, “Hillbilly Swing”, “Bossa Antigua”, “Life of Riley”, “Cheery Monday”, “Laid Back Guitars”
 Onde 101 : “Big Rock”, “Movement Proposition”, “Volatile Reaction”, “Funk Game Loop”, “Malt Shop Bop”, “Raving Energy”, “Werq”
 Espace Classique : “Gymnopedie No 1”, “Canon in D Major”, “Danse Macabre”
+
+Musiques « 1999 » et thème du menu (V0.21.1) / Records of 1999 and menu theme
+Volume égalisé, limiteur, fondu de fin, MP3 (modified: loudness, limiter, fade-out, re-encoded).
+“Neolith”, “Vicious”, “Andreas Theme” (menu) — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/
+“short eurodance” by Spring Spring — https://opengameart.org/content/short-eurodance — CC BY 4.0
+“If you don't love me” by Snabisch — https://opengameart.org/content/if-you-don%C2%B4t-love-me — CC BY 4.0
+“The rave party” by Snabisch — https://opengameart.org/content/the-rave-party — CC BY 4.0
+“It's Love” by Snabisch — https://opengameart.org/content/it%C2%B4s-love — CC BY 3.0
+“I Don't Understand” by Snabisch — https://opengameart.org/content/i-don%C2%B4t-understand — CC BY 3.0
+“90s Racer Techno” by Bogart VGM — https://opengameart.org/content/90s-racer-techno — CC BY 4.0
+“Trance menu” by rezoner (http://soundcloud.com/rezoner/) — https://opengameart.org/content/trance-menu — CC BY 3.0
+“Surf Riot” by joeBaxterWebb — https://opengameart.org/content/surf-riot — CC BY 4.0
+“Corp on Road” by Alexandr Zhelanov — https://opengameart.org/content/corp-on-road — CC BY 3.0
+“Technomania101” by Fupi — https://opengameart.org/content/technomania101-2000s-europop-electronic-dance-music — CC0
+“Black Diamond” by Joth — https://opengameart.org/content/black-diamond — CC0
+“Hyper Ultra-Racing” by cynicmusic — https://opengameart.org/content/hyper-ultra-racing — CC0
+CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/ · CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 
 Voix du copilote, des animateurs, du speaker et du public des rallyes / Co-driver, radio and rally voices
 Synthétisées hors ligne avec Piper (https://github.com/OHF-Voice/piper1-gpl), voix « fr_FR-upmc-medium »

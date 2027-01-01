@@ -3,6 +3,8 @@
 Un jeu de voitures, de rallye et de mécanique dans une vallée suisse imaginaire, en octobre 2001. Gratuit, en français, en cours de développement.
 Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
+**[Le site du jeu](https://skizeup.github.io/redline-99-builds/)** : la carte du Val, les voitures et cinq annonces de Radio Arvel.
+
 ![Départ d'une spéciale de rallye sous la pluie](images/rallye.jpg)
 
 ## Télécharger
@@ -17,7 +19,7 @@ Ce dépôt ne contient que **les versions jouables**, pas le code du jeu.
 
 **Versions de secours**, au cas où : la [V0.19.4.1](../../releases/tag/v0.19.4.1), celle du playtest, puis la [V0.18.5.1](../../releases/tag/v0.18.5.1) et la [V0.18.0](../../releases/tag/v0.18.0). [Toutes les versions](../../releases).
 
-**Pour les curieux**, une préversion à part : la [V0.21.0 « Les histoires du Val »](../../releases/tag/v0.21.0). Des habitants avec du caractère, une vache têtue, neuf défis absurdes, une soirée à plusieurs sur le même PC, une nouvelle radio, et vos amis dans le jeu grâce à de simples fichiers texte. Elle contient aussi le 4x4 et Romane, de l'aperçu [V0.20.1](../../releases/tag/v0.20.1). Elle travaille sur une copie de ta partie : tu peux garder la V0.19.5 à côté.
+**Pour les curieux**, une préversion à part : la [V0.21.1 « Les histoires du Val »](../../releases/tag/v0.21.1). Des habitants avec du caractère, une vache têtue, neuf défis absurdes, une soirée à plusieurs sur le même PC, une nouvelle radio, et vos amis dans le jeu grâce à de simples fichiers texte. Nouveau dans cette version : quatorze morceaux dans l'esprit de 1999 et une station de nuit. Elle contient aussi le 4x4 et Romane, de l'aperçu [V0.20.1](../../releases/tag/v0.20.1). Elle travaille sur une copie de ta partie : tu peux garder la V0.19.5 à côté.
 
 Windows 64 bits, avec une carte graphique compatible Vulkan ou DirectX 12. Si ça rame : **Paramètres › Image**, baisser la qualité.
 
