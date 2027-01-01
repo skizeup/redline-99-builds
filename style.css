@@ -1,0 +1,142 @@
+@font-face { font-family: Saira; src: url(police/SairaSemiCondensed-Medium.ttf); font-weight: 500; font-display: swap; }
+@font-face { font-family: Saira; src: url(police/SairaSemiCondensed-Bold.ttf); font-weight: 700; font-display: swap; }
+@font-face { font-family: Saira; src: url(police/SairaSemiCondensed-ExtraBold.ttf); font-weight: 800; font-display: swap; }
+
+:root {
+  --nuit: #08172b;
+  --nuit-2: #10243f;
+  --or: #ffbd25;
+  --papier: #f6f1db;
+  --encre: #211d19;
+  --rouge: #a3231c;
+  --trait: #cfc5a4;
+  --bord: clamp(18px, 5vw, 80px);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--nuit); color: var(--papier); font: 500 19px/1.55 Saira, "Arial Narrow", sans-serif; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, figure, ul { margin: 0; }
+p + p { margin-top: .9em; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+.papier :focus-visible { outline-color: var(--rouge); }
+
+/* the slanted lettering of the game */
+h1, h2 { font-weight: 800; font-style: italic; line-height: 1; text-wrap: balance; }
+h2 { font-size: clamp(34px, 4.6vw, 62px); margin-bottom: .5em; }
+h3 { font-weight: 800; font-size: 25px; line-height: 1.15; }
+
+/* opening */
+.ouverture { position: relative; }
+.ouverture > img { width: 100%; height: min(82vh, 56.25vw); min-height: 400px; object-fit: cover; object-position: 60% 60%; }
+.titre { padding: 0 var(--bord) 64px; margin-top: -.62em; position: relative; font-size: clamp(64px, 13vw, 200px); line-height: 1; }
+.titre h1 { font-size: 1em; text-transform: uppercase; line-height: .86; letter-spacing: -.015em; }
+.titre h1 span { color: var(--or); }
+.titre p { font-size: clamp(20px, 2vw, 27px); line-height: 1.4; max-width: 34em; margin-top: 30px; }
+.boutons { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 28px; font-size: 19px; line-height: 1.4; }
+.bouton { display: inline-block; background: var(--or); color: var(--nuit); font-weight: 800; font-size: 20px; line-height: 1.2; padding: 15px 30px; text-decoration: none; transform: skewX(-9deg); transition: background .15s; }
+.bouton:hover { background: #ffd469; }
+.bouton.clair { background: var(--nuit); color: var(--papier); }
+.bouton.clair:hover { background: #1c385f; }
+
+section { padding: clamp(56px, 8vw, 120px) var(--bord); }
+.papier { background: var(--papier); color: var(--encre); }
+.papier + .papier { padding-top: 0; }
+
+/* the map */
+.colonne { display: grid; grid-template-columns: minmax(300px, 5fr) 7fr; gap: clamp(28px, 5vw, 80px); max-width: 1320px; margin: auto; }
+.val-texte { align-self: start; position: sticky; top: 32px; }
+.liste { margin-top: 28px; border-top: 2px solid var(--encre); }
+.liste button { display: flex; justify-content: space-between; gap: 16px; width: 100%; padding: 11px 10px; border: 0; border-bottom: 1px solid var(--trait); background: none; color: inherit; font: inherit; font-size: 19px; text-align: left; cursor: pointer; }
+.liste button:hover { background: #ece4c6; }
+.liste button[aria-pressed=true] { background: var(--rouge); color: #fff; font-weight: 700; }
+.liste span:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cadre { position: relative; border: 1px solid #a99b72; }
+.cadre img { width: 100%; }
+.cadre svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.route-bord { fill: none; stroke: #5d4a35; stroke-linejoin: round; stroke-linecap: round; }
+.route { fill: none; stroke: #fffdf4; stroke-linejoin: round; stroke-linecap: round; }
+.route.large { stroke: #f7dc83; }
+.piste { fill: none; stroke: #5d4a35; stroke-width: 4; stroke-dasharray: 14 9; }
+.trace-fond { fill: none; stroke: #fff; stroke-width: 25; stroke-linejoin: round; stroke-linecap: round; }
+.trace { fill: none; stroke: var(--rouge); stroke-width: 14; stroke-linejoin: round; stroke-linecap: round; }
+#depart { fill: #fff; stroke: var(--rouge); stroke-width: 9; }
+.noms text { font: 800 50px Saira, sans-serif; fill: var(--encre); stroke: #f8f3df; stroke-width: 10; paint-order: stroke; stroke-linejoin: round; }
+.noms .eau { fill: #2c5f7c; font-size: 38px; }
+.noms .petit { font-size: 36px; }
+.fiche { padding-top: 26px; }
+.fiche strong { font-weight: 800; font-size: 25px; display: block; }
+.fiche span { display: block; }
+#profil { width: 100%; height: 110px; margin-top: 12px; border-bottom: 2px solid var(--encre); }
+#profil path { fill: #d9b98f; stroke: #8a5526; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.echelle { font-size: 16px; padding-top: 6px; }
+
+/* second-hand cars */
+.annonces > * { max-width: 1320px; margin-left: auto; margin-right: auto; }
+.annonces h2 { padding-top: clamp(40px, 6vw, 80px); border-top: 2px solid var(--encre); font-style: normal; }
+.chapeau { max-width: 1320px; }
+.grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 30px; margin-top: 40px; }
+.grille img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.grille h3 { margin-top: 16px; font-size: 28px; }
+h2 small { font-size: 18px; font-style: normal; font-weight: 700; color: var(--rouge); white-space: nowrap; }
+.nuit h2 small { color: var(--or); }
+.grille small { font-size: 16px; font-weight: 700; color: var(--rouge); margin-left: 4px; }
+.chiffres { font-weight: 700; margin: 4px 0 8px; }
+.grille p + p { margin-top: 0; }
+
+/* picture beside text */
+.cote { display: grid; grid-template-columns: 4fr 7fr; gap: clamp(28px, 5vw, 80px); align-items: center; max-width: 1480px; margin: auto; }
+.cote > img { width: 100%; }
+.inverse > div { order: 2; }
+.inverse { grid-template-columns: 7fr 4fr; }
+.cote p { max-width: 36em; }
+.large { width: calc(100% + 2 * var(--bord)); max-width: none; margin: clamp(56px, 8vw, 120px) calc(-1 * var(--bord)) 0; max-height: 92vh; object-fit: cover; }
+#garage, #rallye { padding-bottom: 0; }
+
+.radio { max-width: 1480px; margin: clamp(56px, 7vw, 100px) auto 0; border-top: 2px solid var(--encre); padding-top: 26px; }
+.radio h3 { font-size: 34px; }
+.radio > p { max-width: 40em; }
+.radio ul { list-style: none; padding: 0; margin-top: 22px; }
+.radio li { display: grid; grid-template-columns: 130px 1fr; gap: 24px; align-items: center; padding: 14px 0; border-top: 1px solid var(--trait); }
+.radio li p { font-size: 22px; line-height: 1.4; max-width: 48em; }
+.radio button { font: inherit; font-weight: 700; font-size: 18px; padding: 10px 0; color: var(--papier); background: var(--encre); border: 0; cursor: pointer; }
+.radio button:hover { background: #443c34; }
+.radio button[aria-pressed=true] { background: var(--rouge); }
+
+.epreuves { padding-left: 1.1em; margin: 1em 0; }
+.epreuves li { margin: .35em 0; }
+.epreuves li::marker { color: var(--or); }
+
+.telecharger > * { max-width: 1320px; margin-left: auto; margin-right: auto; }
+.versions { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.versions article { border: 2px solid var(--encre); padding: 28px; display: flex; flex-direction: column; align-items: flex-start; }
+.versions p { margin: 10px 0 22px; }
+.versions .bouton { margin: auto 0 0 6px; }
+.versions span { margin-top: 14px; font-size: 17px; }
+.savoir { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 48px; margin-top: 44px; }
+.savoir p { margin: 0; }
+
+footer { padding: 48px var(--bord) 64px; font-size: 16px; color: #c9cfd6; }
+footer p { max-width: 62em; }
+
+@media (max-width: 860px) {
+  body { font-size: 18px; }
+  .colonne, .cote, .inverse, .versions, .savoir { grid-template-columns: minmax(0, 1fr); }
+  .inverse > div { order: 0; }
+  .val-texte { position: static; }
+  .grille { grid-template-columns: 1fr 1fr; gap: 36px 20px; }
+  .ouverture > img { height: 62vw; min-height: 300px; }
+  .titre h1 { font-size: 16.6vw; white-space: nowrap; }
+  .titre { margin-top: -9vw; }
+  .bouton { margin-left: 5px; }
+}
+@media (max-width: 560px) {
+  .grille { grid-template-columns: minmax(0, 1fr); }
+  .radio li { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .radio li p { font-size: 20px; }
+  .radio button { width: 130px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

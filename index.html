@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REDLINE ’99 — rallye et mécanique dans une vallée suisse</title>
+<meta name="description" content="Un jeu de conduite, de rallye et de mécanique dans une vallée suisse inventée, en octobre 2001. Gratuit, pour Windows.">
+<link rel="canonical" href="https://skizeup.github.io/redline-99-builds/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:url" content="https://skizeup.github.io/redline-99-builds/">
+<meta property="og:title" content="REDLINE ’99">
+<meta property="og:description" content="Une vieille Silex rouge, 1’500 francs et un premier rallye dans huit jours. Jeu gratuit, pour Windows.">
+<meta property="og:image" content="https://skizeup.github.io/redline-99-builds/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="ouverture">
+  <img src="img/lac.jpg" width="1920" height="1080" alt="Une petite voiture rouge roule au bord d’un lac de montagne, face au soleil de fin d’après-midi.">
+  <div class="titre">
+    <h1>Redline <span>’99</span></h1>
+    <p>Octobre 2001, dans une vallée suisse qui n’existe pas. Vous avez une vieille Silex rouge, 1’500 francs et un premier rallye dans huit jours.</p>
+    <div class="boutons">
+      <a class="bouton" href="https://github.com/skizeup/redline-99-builds/releases/tag/v0.19.5">Télécharger pour Windows</a>
+      <a class="lien" href="#telecharger">Gratuit, 579 Mo. Quelle version prendre ?</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="val papier" id="val">
+  <div class="colonne">
+    <div class="val-texte">
+      <h2>Le Val d’Arvel</h2>
+      <p>Deux villages, une scierie, un barrage, et des cols entre les deux. Quatorze kilomètres de routes en tout, du goudron rapiécé au chemin de forêt. C’est petit, et on finit par connaître chaque virage.</p>
+      <p>Cette carte est dessinée à partir du terrain du jeu. Choisissez une spéciale pour voir où elle passe et ce qu’elle grimpe.</p>
+      <div class="liste" id="liste" role="group" aria-label="Les huit spéciales"></div>
+      <div class="fiche" aria-live="polite">
+        <strong id="nom"></strong>
+        <span id="fiche"></span>
+        <svg id="profil" viewBox="0 0 600 130" preserveAspectRatio="none" aria-hidden="true"><path></path></svg>
+        <span class="echelle" id="echelle"></span>
+      </div>
+    </div>
+    <figure class="carte">
+      <div class="cadre">
+        <img src="img/carte.webp" width="1490" height="2270" alt="Carte en relief du Val d’Arvel : Arvel au centre, Pont en bas, le lac du Servan à droite." loading="lazy">
+        <svg viewBox="0 0 1490 2270" aria-hidden="true">
+          <g id="routes"></g>
+          <path id="fond" class="trace-fond"></path>
+          <path id="trace" class="trace"></path>
+          <circle id="depart" r="15"></circle>
+          <g class="noms">
+            <text x="300" y="1078" text-anchor="end">Arvel</text>
+            <text x="560" y="2075">Pont</text>
+            <text x="985" y="1500" class="eau">Lac du Servan</text>
+            <text x="770" y="850" class="petit">Scierie</text>
+          </g>
+        </svg>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="annonces papier" id="autos">
+  <h2>Occasions du moment</h2>
+  <p class="chapeau">Six voitures, aucune neuve. Les chiffres sont ceux du jeu, moteur en bon état et pièces d’origine.</p>
+  <div class="grille">
+    <article>
+      <img src="img/silex.jpg" width="1200" height="675" loading="lazy" alt="Silex 1.6 rouge devant un chalet de pierre">
+      <h3>Silex 1.6</h3>
+      <p class="chiffres">Compacte, traction. 111 ch, 1’000 kg, 200 km/h.</p>
+      <p>Celle qui vous attend dans le garage, avec une fiche d’inspection à remplir avant de tourner la clé.</p>
+    </article>
+    <article>
+      <img src="img/neve.jpg" width="1200" height="675" loading="lazy" alt="Coupé Névé R 1.8 ivoire en travers sur la route du col">
+      <h3>Névé R 1.8</h3>
+      <p class="chiffres">Coupé, propulsion. 145 ch, 1’060 kg, 216 km/h.</p>
+      <p>Roger, à l’atelier, en a une de 1983. Il dit qu’elle est imbattable. Il le dit depuis 1983.</p>
+    </article>
+    <article>
+      <img src="img/4s.jpg" width="1200" height="675" loading="lazy" alt="Silex 4S 2.0 en livrée de rallye sur une route de gravier">
+      <h3>Silex 4S 2.0</h3>
+      <p class="chiffres">Compacte, quatre roues motrices. 164 ch, 1’180 kg, 198 km/h.</p>
+      <p>La plus puissante des six. Pour la terre, la pluie et les matins où il faut gagner.</p>
+    </article>
+    <article>
+      <img src="img/fairheaven.jpg" width="1200" height="675" loading="lazy" alt="Break Fairheaven SW 2.3 vert sapin sur un chemin de campagne">
+      <h3>Fairheaven SW 2.3</h3>
+      <p class="chiffres">Break, propulsion. 133 ch, 1’310 kg, 192 km/h.</p>
+      <p>Un appartement entier entre dans le coffre. C’est même une épreuve du jeu.</p>
+    </article>
+    <article>
+      <img src="img/kiri.jpg" width="1200" height="675" loading="lazy" alt="Kiri 1.3 jaune dans le village">
+      <h3>Kiri 1.3</h3>
+      <p class="chiffres">Citadine, traction. 87 ch, 840 kg, 182 km/h.</p>
+      <p>La plus légère et la moins puissante. On la conduit à fond, et on s’excuse au village.</p>
+    </article>
+    <article>
+      <img src="img/grison.jpg" width="1200" height="675" loading="lazy" alt="4x4 Grison V8 sur la piste du Servan">
+      <h3>Grison V8 <small>préversion</small></h3>
+      <p class="chiffres">Tout-terrain, boîte de transfert. 149 ch, 1’540 kg, 164 km/h.</p>
+      <p>Gamme longue, gamme courte, et une piste de boue, de gués et de bosses pour s’en servir.</p>
+    </article>
+  </div>
+</section>
+
+<section class="nuit" id="garage">
+  <div class="cote">
+    <div>
+      <h2>On répare soi-même</h2>
+      <p>Lever la voiture au cric, déposer une roue, changer les plaquettes, serrer au couple. Dans l’atelier technique, la carrosserie devient transparente et chaque pièce se compare à celle qui est montée, en chevaux, en kilos, en degrés de frein.</p>
+      <p>Si vous tapez, ça casse pour de bon. Un pare-chocs reste au bord de la route, un train avant tire à gauche, et la facture est pour vous.</p>
+    </div>
+    <img src="img/atelier.jpg" width="1600" height="900" loading="lazy" alt="Atelier technique : la voiture en transparence, l’amortisseur choisi en couleur, et ses chiffres à droite.">
+  </div>
+  <img class="large" src="img/garage.jpg" width="1920" height="1080" loading="lazy" alt="Le garage de départ : poutres, murs de pierre, néons, et la Silex rouge au milieu.">
+</section>
+
+<section class="nuit rallye" id="rallye">
+  <div class="cote inverse">
+    <div>
+      <h2>Le copilote parle, vous conduisez</h2>
+      <p>Huit spéciales sur goudron et sur gravier, un copilote qui annonce les virages, un championnat qui se joue sur plusieurs week-ends. Entre deux, le parc d’assistance : tant de minutes, pas une de plus.</p>
+      <p>Quand il pleut, l’eau est calculée sous chaque pneu. Elle stagne dans les ornières et sèche d’abord là où tout le monde passe.</p>
+    </div>
+    <img src="img/pluie.jpg" width="1600" height="900" loading="lazy" alt="La Silex bleue sous la pluie, les phares reflétés dans la route mouillée.">
+  </div>
+  <img class="large" src="img/rallye.jpg" width="1920" height="1080" loading="lazy" alt="La Silex 4S de rallye dans une épingle bordée de mélèzes ; la note du copilote est affichée en haut.">
+</section>
+
+<section class="papier gens" id="gens">
+  <div class="cote">
+    <div>
+      <h2>Marguerite <small>préversion</small></h2>
+      <p>Onze ans, sept cents kilos. Certains matins, elle choisit une route pour réfléchir, et la circulation s’adapte. Klaxonner ne sert à rien.</p>
+      <p>Les autres habitants du Val ont aussi leurs habitudes. Gérard compte les bruits, Monique sait tout, Raymond a gagné une course en 1969 et vous la racontera. Ils regardent votre voiture, vos résultats et l’heure à laquelle vous rentrez.</p>
+    </div>
+    <img src="img/marguerite.jpg" width="1600" height="900" loading="lazy" alt="Une vache brune et blanche, avec un collier rouge et une grosse cloche, au milieu de la route.">
+  </div>
+
+  <div class="radio">
+    <h3>Radio Arvel, 99.4</h3>
+    <p>La station du Val donne la météo, l’état des routes et des nouvelles des voisins. Voici cinq annonces tirées du jeu (voix de synthèse).</p>
+    <ul id="radio">
+      <li><button type="button" data-son="marguerite_2">Écouter</button><p>« Info route : une vache au milieu de la chaussée. C’est Marguerite. Un agent est allé lui parler. Il est revenu. »</p></li>
+      <li><button type="button" data-son="small_2">Écouter</button><p>« Petite annonce : à vendre, quatre pneus d’hiver presque neufs. Motif : la voiture est dans le lac. »</p></li>
+      <li><button type="button" data-son="ad_2">Écouter</button><p>« La Casse Jaquet, route de la scierie. Votre prochaine voiture y est déjà. La dernière aussi. »</p></li>
+      <li><button type="button" data-son="gossip_2">Écouter</button><p>« C’est Monique. Gérard a écrit à la commune pour le bruit des cloches. La commune lui a répondu : lesquelles ? »</p></li>
+      <li><button type="button" data-son="call_raymond_1">Écouter</button><p>« Ici Raymond. En soixante-neuf, j’ai pris le lacet de l’église sur deux roues. Avec le curé à bord. »</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="nuit" id="defis">
+  <div class="cote">
+    <div>
+      <h2>À plusieurs, sur un seul PC <small>préversion</small></h2>
+      <p>De deux à huit joueurs, chacun son tour au volant. Les épreuves sont affichées au Café du Torrent :</p>
+      <ul class="epreuves">
+        <li>Trente œufs sur le siège passager, un col à passer.</li>
+        <li>Un appartement entier, un seul break.</li>
+        <li>De la place à Pont, sans qu’on parle de vous à midi.</li>
+        <li>1300 cm³ contre Maître Goliath et sa 4S.</li>
+        <li>Glisser autour d’une fondue sans rien renverser.</li>
+      </ul>
+      <p>Et la Coupe des poubelles, un championnat en épaves. Le vainqueur reçoit une clé rouillée.</p>
+    </div>
+    <img src="img/nuit.jpg" width="1600" height="900" loading="lazy" alt="Une Névé garée de nuit devant l’épicerie d’Arvel, vitrines allumées, l’église au fond.">
+  </div>
+</section>
+
+<section class="papier telecharger" id="telecharger">
+  <h2>Télécharger</h2>
+  <div class="versions">
+    <article>
+      <h3>V0.19.5, la version conseillée</h3>
+      <p>Carrière, championnats, atelier technique, cinq voitures, ateliers de livrées et de parcours. C’est la plus éprouvée.</p>
+      <a class="bouton" href="https://github.com/skizeup/redline-99-builds/releases/tag/v0.19.5">Prendre la V0.19.5</a>
+      <span>ZIP de 579 Mo, 29 décembre 2026</span>
+    </article>
+    <article>
+      <h3>V0.21.1, la préversion</h3>
+      <p>Tout ce qui précède, plus les habitants, les défis, la soirée à plusieurs, Radio Arvel, une station de nuit et le Grison V8. Plus neuve, donc moins rodée.</p>
+      <a class="bouton clair" href="https://github.com/skizeup/redline-99-builds/releases/tag/v0.21.1">Prendre la V0.21.1</a>
+      <span>ZIP de 645 Mo, 1er janvier 2027</span>
+    </article>
+  </div>
+  <div class="savoir">
+    <p><strong>Pour lancer.</strong> Extraire tout le ZIP, puis ouvrir l’exe. Rien à installer. Le jeu n’est pas signé : si Windows affiche un écran bleu, choisir « Informations complémentaires », puis « Exécuter quand même ».</p>
+    <p><strong>Pour jouer.</strong> Windows 64 bits, clavier ou manette. Les volants sont prévus. La boîte est manuelle, l’automatique s’active dans les paramètres.</p>
+    <p><strong>Où en est le jeu.</strong> En chantier. Il est développé et contrôlé sur un Mac M1 ; les essais sur différents PC et avec un vrai volant restent à faire. Si quelque chose cloche chez vous, c’est utile de le savoir.</p>
+    <p><strong>Vos parties.</strong> Les deux versions s’installent côte à côte, et chacune garde ses propres sauvegardes.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Toutes les images viennent du jeu, sans retouche (version 0.21.1). Les lieux, les marques et les habitants sont inventés.</p>
+  <p>Carrosseries d’après les modèles de <a href="https://sketchfab.com/DanielZhabotinsky">DanielZhabotinsky</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>, modifiés) : Milano ’95, Tiara GT ’83, Thunderbolt ’96, Fairheaven SW ’84, Kiri ’86, Bokaroo ’67. Caractères Saira Semi Condensed, licence OFL. Fait avec Godot. La <a href="https://github.com/skizeup/redline-99-builds/blob/main/CREDITS.txt">liste complète des auteurs</a> est aussi livrée avec le jeu.</p>
+  <p>Voix de Radio Arvel : synthèse <a href="https://github.com/OHF-Voice/piper1-gpl">Piper</a>, voix « fr_FR-upmc-medium ». Les cinq enregistrements sont diffusés sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>.</p>
+</footer>
+
+<script src="carte.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
